@@ -23,16 +23,19 @@ jobs:
       fail-fast: false
       matrix:
         id:
+          - "alpine-19"
           - "alpine-18"
           - "alpine-17"
           - "alpine-16"
           - "alpine-15"
           - "alpine-14"
+          - "alpine-19-slim"
           - "alpine-18-slim"
           - "alpine-17-slim"
           - "alpine-16-slim"
           - "alpine-15-slim"
           - "alpine-14-slim"
+          - "debian-19"
           - "debian-18"
           - "debian-17"
           - "debian-16"
